@@ -1,0 +1,24 @@
+# Exclude all
+*
+
+# Allow root-level files
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+# Allow these folders
+!/src/
+!/script/
+
+# Explicitly track only selected files
+!/src/__init__.py
+!/src/config.py
+!/src/data.py
+!/src/metrics.py
+!/src/model.py
+!/src/trainer.py
+!/src/utils.py
+!/src/infer_utils.py
+!/script/train.py
+!/script/eval.py
+!/script/infer_dicom.py
